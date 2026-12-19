@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Polished editorial typography for Markdown preview without external plugin */
+.article-prose {
+  @apply text-zinc-800 leading-relaxed text-[16px];
+}
+.article-prose h1 {
+  @apply text-3xl sm:text-4xl font-bold tracking-tight text-zinc-950 mt-2 mb-5 leading-tight;
+}
+.article-prose h2 {
+  @apply text-2xl font-bold tracking-tight text-zinc-900 mt-10 mb-3 pb-2 border-b border-zinc-200;
+}
+.article-prose h3 {
+  @apply text-xl font-semibold text-zinc-900 mt-7 mb-2;
+}
+.article-prose h4 {
+  @apply text-lg font-semibold text-zinc-800 mt-5 mb-2;
+}
+.article-prose p {
+  @apply my-4 leading-7;
+}
+.article-prose ul {
+  @apply list-disc pl-6 my-4 space-y-1.5;
+}
+.article-prose ol {
+  @apply list-decimal pl-6 my-4 space-y-1.5;
+}
+.article-prose li {
+  @apply leading-7;
+}
+.article-prose blockquote {
+  @apply border-l-4 border-brand-500 bg-brand-50/50 pl-4 pr-3 py-2 my-5 rounded-r-md text-zinc-700 italic;
+}
+.article-prose code {
+  @apply font-mono text-[0.875em] bg-zinc-100 text-zinc-900 px-1.5 py-0.5 rounded;
+}
+.article-prose pre {
+  @apply bg-zinc-950 text-zinc-100 p-4 rounded-xl overflow-x-auto my-5 text-sm leading-6;
+}
+.article-prose pre code {
+  @apply bg-transparent text-inherit p-0;
+}
+.article-prose a {
+  @apply text-brand-600 hover:text-brand-700 underline underline-offset-2;
+}
+.article-prose table {
+  @apply w-full border-collapse my-6 text-sm;
+}
+.article-prose th {
+  @apply bg-zinc-100 border border-zinc-200 px-3 py-2 text-left font-semibold text-zinc-900;
+}
+.article-prose td {
+  @apply border border-zinc-200 px-3 py-2 text-zinc-700;
+}
+.article-prose hr {
+  @apply my-8 border-zinc-200;
+}
+.article-prose strong {
+  @apply font-semibold text-zinc-950;
+}
